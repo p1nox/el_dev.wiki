@@ -2,7 +2,7 @@
 
 Windows: https://www.youtube.com/watch?v=9fNKy9zOPkg
 
-2) Bajar repositorio: 
+2) Bajar repositorio: https://github.com/p1nox/el_dev/archive/main.zip
 
 3) Abrir consola/terminal en la carpeta del repositorio:
 
